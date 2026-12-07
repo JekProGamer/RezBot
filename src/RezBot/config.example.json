@@ -1,6 +1,6 @@
 {
   "MaxPlayersPerIp": 2,
-  "BlockMinutes": 30,
+  "BlockMinutes": 5,
   "EnableIpAllowlist": false,
   "AllowedIps": []
 }
