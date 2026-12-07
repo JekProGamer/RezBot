@@ -10,7 +10,7 @@ CounterStrikeSharp plugin for connection-flood mitigation.
 ## Initial policy
 - Exact IP matching only (no subnet matching).
 - Maximum 2 simultaneously connected human players per exact IP.
-- When a third connection from the same IP is observed, reject that connection and temporarily block that IP for 30 minutes.
+- When a third connection from the same IP is observed, reject that connection and temporarily block that IP for 5 minutes.
 - Existing two players are not kicked.
 - Bots are ignored by the per-IP player limit.
 - Admin/IP allowlist is optional and disabled by default.
