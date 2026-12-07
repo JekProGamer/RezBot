@@ -161,7 +161,7 @@ public sealed class RezBotPlugin : BasePlugin
     private sealed class Config
     {
         public int MaxPlayersPerIp { get; set; } = 2;
-        public int BlockMinutes { get; set; } = 30;
+        public int BlockMinutes { get; set; } = 5;
         public bool EnableIpAllowlist { get; set; } = false;
         public List<string> AllowedIps { get; set; } = new();
     }
